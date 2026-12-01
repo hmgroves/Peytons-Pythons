@@ -54,6 +54,7 @@ nav {
 }
 main {
     display: grid;
+    grid-template-columns: 1fr;
     gap: var(--space-big); 
     margin: var(--space-big) auto; 
     padding: 0 var(--space-big);
@@ -140,7 +141,6 @@ ul {
 }
 .card { 
     display: grid;
-    grid-column: var(--grid-columns);
     padding: var(--space-med); 
     margin: 0 0 var(--space-big) 0;
     background: var(--color-card); 
@@ -172,12 +172,17 @@ ul {
 .top-link:hover {
     text-decoration: underline;
 }
+.news-button {
+    margin-top: var(--space-small);
+}
+
 .story-guide{
     align-self:start;
     margin: 0 2rem 0 0;
     padding:1rem;
-    border:1px solid var(--color-main);
+    border:1px solid var(--color-accent);
     border-radius:var(--radius-med);
+    background-color:var(--color-main);
 }
 .story-guide h2 {
     text-align: center;
@@ -189,18 +194,12 @@ ul {
 
 @media (min-width:52rem){
     main{
-        grid-template-columns:14rem 1fr;
+        grid-template-columns:15rem 1fr;
     }
     nav {
         padding: var(--space-small);
         outline:3px solid var(--color-accent);
         border-radius: var(--radius-small);
-    }
-    .story-guide{
-        position:sticky;
-        inset-block-start:1rem;
-        z-index:var(--layer-sticky);
-        margin-bottom: 0px;
     }
     header { 
         display:flex; 
@@ -217,6 +216,18 @@ ul {
         flex-wrap:wrap; 
         width: auto; 
     }
+    .story-guide{
+        position:sticky;
+        inset-block-start:1rem;
+        z-index:var(--layer-sticky);
+        margin-bottom: 0px;
+    }
+    .card {
+        grid-column: var(--grid-columns);
+    }
+    .news-button {
+    margin-top: 0;
+}
 }
 
 .theme-alt { 

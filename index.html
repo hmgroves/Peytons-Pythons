@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Coiny&family=Dongle&family=Sniglet:wght@400;800&family=Tangerine:wght@400;700&display=swap" 
     rel="stylesheet">
-  <title>Peyton's Pythons</title>
+  <title>Peyton's Pythons - Home</title>
   <link rel="stylesheet" href="styles.css">
   <script src="navigation.js" defer></script>
 </head>
@@ -16,56 +16,58 @@
         <span class="first">
         <p class="eyebrow">Welcome to</p>
         <h1>Peyton's Pythons</h1>
-        <p>A place where I share about my snakes, announce new clutches, and upload general snake blog posts.</p>
+        <p class="lede">A place where I share about my snakes, announce new clutches, and upload general snake blog posts.</p>
         </span>
         <nav aria-label="Primary navigation">
             <button class="menu-button" type="button" aria-controls="primary-nav" aria-expanded="false" hidden>Menu</button>
             <ul class="nav-list" id="primary-nav">
                 <li><a href="index.html" aria-current="page">Home</a></li>
-                <li><a href="enclosures.html">Baby Form</a></li>
-                <li><a href="food.html">Blog Posts</a></li>
-                <li><a href="food.html">Newsletter</a></li>
-                <li><a href="support.html">Contact</a></li>
+                <li><a href="form.html">Baby Form</a></li>
+                <li><a href="blog.html">Blog Posts</a></li>
+                <li><a href="index.html#section-four">Newsletter</a></li>
+                <li><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
     </header>
     <main>
         <aside class="story-guide">
-            <h2>In this story</h2>
-            <a href="#section-one">Exploring the Spider Morph</a>
-            <a href="#section-two">Separating Genetic Features</a>
+            <h2>On this Page</h2>
+            <a href="#section-one">About my Snakes</a>
+            <a href="#section-two">New Clutches</a>
+            <a href="#section-three">Latest Blog Post</a>
+            <a href="#section-four">Newsletter and Links</a>
         </aside>
         <article>
         <section class="card">
-            <h2 id="introduction">About my snakes</h2>
+            <h2 id="section-one">About my snakes</h2>
             <p>Ball pythons are a very popular pet snake due to their manageable size, docile nature, and beautiful variety of patterns. 
                 They are native to sub-Saharan Africa and are known for their tendency to curl into a ball when threatened.</p>
             <p>This guide is an intro into the basics of caring for a ball python, including enclosures, feeding, and handling.</p>
             <img src="assets/.png" alt="image tbd">
         </section>
         <section class="card">
-            <h2>Baby posting</h2>
+            <h2 id="section-two">New Clutches</h2>
             <p>Ball pythons are a very popular pet snake due to their manageable size, docile nature, and beautiful variety of patterns. 
                 They are native to sub-Saharan Africa and are known for their tendency to curl into a ball when threatened.</p>
             <p>This guide is an intro into the basics of caring for a ball python, including enclosures, feeding, and handling.</p>
             <img src="assets/.png" alt="image tbd">
         </section>
         <section class="card">
-            <h2>Blog posting</h2>
+            <h2 id="section-three">Latest Blog Post</h2>
             <p>Ball pythons are a very popular pet snake due to their manageable size, docile nature, and beautiful variety of patterns. 
                 They are native to sub-Saharan Africa and are known for their tendency to curl into a ball when threatened.</p>
             <p>This guide is an intro into the basics of caring for a ball python, including enclosures, feeding, and handling.</p>
             <img src="assets/.png" alt="image tbd">
         </section>
         <section class="card">
-            <h2>To Learn More</h2>
+            <h2 id="section-four">To Learn More</h2>
             <ul>
                 <li><a href="https://www.morphmarket.com/morphpedia/ball-pythons/">Explore different varieties and colors of ball pythons</a></li>
                 <li><a href="https://www.youtube.com/@GreenRoomPythons">A great informational youtube channel</a></li>
                 <li><a href="https://www.youtube.com/@SnakeDiscovery">Another great informational youtube channel</a></li>
             </ul>
             <form><input id="email" type="email" placeholder="name@example.com">
-            <button type="submit">Join our Newsletter</button></form>
+            <button type="submit" class="news-button">Join our Newsletter</button></form>
             <a class="top-link" href="#">Return to Top</a>
         </section>
     </article>

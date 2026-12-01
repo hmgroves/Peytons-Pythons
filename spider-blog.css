@@ -1,0 +1,149 @@
+
+*, *::before, *::after { 
+    box-sizing: border-box; 
+    margin: 0;
+}
+input, form, button {
+    font: inherit; 
+} 
+.sniglet-regular {
+  font-family: "Sniglet", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+.coiny-regular {
+  font-family: "Coiny", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+:root {
+  --color-main: #e2ba80;
+  --color-accent: #714019;
+  --color-card: #ffffff;
+  --color-text: #241c10;
+  --color-background: #fffdf2;
+  --space-big: 2rem;
+  --space-med: 1rem;
+  --space-small: .5rem;
+  --width-large: 80rem;
+  --radius-big: .75rem;
+  --radius-med: .5rem;
+  --radius-small: .25rem;
+  --content-justify: left;
+  --grid-columns: 1/3;
+  --layer-raised:10;
+  --layer-sticky:20;
+  --layer-overlay:30;
+  --font-family-main: "Sniglet", Arial, sans-serif;
+  --font-family-head: "Coiny", Georgia, serif;
+}
+
+body {
+    line-height:1.6;
+}
+.feature-figure{
+    position:relative;
+    margin:0;
+    padding:1rem;
+    border:1px solid var(--color-accent);
+    border-radius:var(--radius-med);
+}
+img{
+    display:block;
+    max-width:100%;
+    height:auto;
+}
+.pull-quote{
+    margin:2rem 0;
+    padding:1rem;
+    border-inline-start:.4rem solid var(--color-accent);
+    font-size:1.35rem;
+}
+.quote-credit {
+    text-align: right;
+    font-style: italic;
+    font-size: 0.9rem;
+    margin: -1rem 1rem 0rem 0rem;
+}
+.shape-portrait{
+    float:left;
+    width: 420px;
+    height: 420px;
+    shape-image-threshold: 0.5;
+    shape-margin:1rem;
+}
+.label {
+    position:relative;
+    inset-block-start:24rem;
+    inset-inline-end:26rem;
+    z-index: var(--layer-raised);
+    padding:.5rem;
+    background:var(--color-accent);
+    color:var(--color-main);
+    border-radius:var(--radius-med);
+    text-align:center;
+}
+
+section {
+    background-color: var(--color-card);
+    border:1px solid var(--color-main);
+    border-radius: var(--radius-med);
+    padding: var(--space-med);
+    margin: var(--space-med) 0;
+}
+
+@supports (shape-outside:polygon(0 0)){
+    .shape-portrait{
+        float:left;
+        width: 420px;
+        height: 420px;
+        shape-outside: polygon(round 20px, 0% 0%,30% 0%, 50% 10%, 60% 33%, 85% 42%, 65% 55%, 100% 75%, 100% 85%, 90% 100%, 0% 100%);
+        shape-image-threshold: 0.5;
+        shape-margin:1rem;
+    }
+    .label {
+        position:relative;
+        inset-block-start:24rem;
+        inset-inline-end:13rem;
+        z-index: var(--layer-raised);
+        padding:.5rem;
+        background:var(--color-accent);
+        color:var(--color-main);
+        border-radius:var(--radius-med);
+        text-align:center;
+    }
+} 
+        
+@supports (clip-path:polygon(0 0)){
+    .feature-figure img{
+        clip-path:polygon(50% 0, 65% 10%, 75% 5%, 85% 10%, 75% 12%, 68% 20%,
+        70% 25%, 78% 20%, 90% 33%, 78% 30%, 73% 35%, 73% 45%, 80% 48%, 85% 55%,
+        78% 52%, 70% 55%, 68% 60%, 75% 65%, 80% 72%, 75% 68%, 65% 65%, 60% 68%,
+        62% 80%, 50% 90%, 38% 80%, 
+        40% 68%, 35% 65%, 25% 68%, 20% 72%, 25% 65%, 32% 60%, 30% 55%, 22% 52%,
+        15% 55%, 20% 48%, 27% 45%, 27% 35%, 22% 30%, 10% 33%, 22% 20%, 30% 25%,
+        32% 20%, 25% 12%, 15% 10%, 25% 5%, 35% 10%);
+    }
+}
+
+@media (min-width:52rem){
+    .pull-quote{
+        position:relative;
+        z-index:var(--layer-raised);
+        margin-inline-start:-.5rem;
+        background:var(--color-background);
+    }
+}
+@media (max-width:488px){
+    .issue-badge{
+        position:static;
+        display:inline-block;
+        margin-inline-start:1rem;
+    }
+    .label{
+        position:static;
+        display:inline-block;
+        margin:1rem 0 0 0;
+    }
+}
