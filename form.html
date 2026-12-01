@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Coiny&family=Dongle&family=Sniglet:wght@400;800&family=Tangerine:wght@400;700&display=swap" 
+    rel="stylesheet">
+  <title>Peyton's Pythons - Application Form</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="form.css">
+  <script src="navigation.js" defer></script>
+</head>
+<body>
+    <header>
+        <span class="first">
+        <p class="eyebrow">Application Request</p>
+        <h1>Adopt a Baby Ball Python</h1>
+        <p class="lede">Fill out this form to be considered to adopt from the next clutch. <br>
+            After submission you will receive an email within 48 hours letting you know of your application status.</p>
+        </span>
+        <nav aria-label="Primary navigation">
+            <button class="menu-button" type="button" aria-controls="primary-nav" aria-expanded="false" hidden>Menu</button>
+            <ul class="nav-list" id="primary-nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="form.html" aria-current="page">Baby Form</a></li>
+                <li><a href="blog.html">Blog Posts</a></li>
+                <li><a href="index.html#section-four">Newsletter</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="expectations">
+            <h2>Adoption Application</h2>
+            <p>Please fill out all fields unless otherwise stated. All information submitted in this form will be kept confidential.</p>
+        </section>
+        <form method="get">
+            <fieldset>
+                <legend>Contact information</legend>
+                <p class="help">Please use an actual name and not your social media handle.</p>
+                <div class="field">
+                    <label for="name">Full Name</label>
+                    <input id="name" name="name" type="text" autocomplete="name" required>
+                </div>
+                <div class="field">
+                    <label for="email">Email address</label>
+                    <input id="email" name="email" type="email" autocomplete="email" required>
+                </div>
+                <div class="field">
+                    <label for="phone">Phone Number (optional)</label>
+                    <input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="12">
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Baby Selection</legend>
+                <p class="help">Please select what baby you are interested in.</p>
+                <label class="choice"><input type="radio" name="request_type" value="option-a"> Male normal ball</label>
+                <label class="choice"><input type="radio" name="request_type" value="option-b"> Female normal ball</label>
+                <label class="choice"><input type="radio" name="request_type" value="option-c"> Male pinstripe morph ball</label>
+                <label class="choice"><input type="radio" name="request_type" value="option-d"> Female pinstripe morph ball</label>
+                <label class="choice"><input type="radio" name="request_type" value="option-e" checked> Any baby ball</label>
+            </fieldset>
+            <fieldset>
+                <legend>Details and Deposit</legend>
+                <div class="field">
+                    <p class="help" id="details-help">Please explain why you are a good candidate to adopt a baby ball python within the 500 character 
+                        limit.</p>
+                    <textarea id="details" name="details" aria-describedby="details-help" minlength="10" maxlength="500" required></textarea>
+                </div>
+                <div id="deposit">
+                    <p class="help">Do you agree to a $50 nonrefundable deposit?</p>
+                    <label class="choice"><input type="checkbox" name="deposit" required> Yes</label>
+                </div>
+                </fieldset>
+                <button type="submit">Submit Application</button>
+            </form>
+            <section id="states">
+                <h2>F5 · State and Recovery Specimen</h2>
+                <p>Document default, focus, required, valid, invalid, disabled, and a static server-returned error. Keep this section separate from the 
+                    primary blank form when necessary to avoid misleading users.</p>
+                <div class="error-summary">
+                    <h3>There is a problem with your submission</h3>
+                    <p><a href="#error-example">Email address needs attention</a></p>
+                </div>
+                <div class="field-error">
+                    <label for="error-example">Email address</label>
+                    <input id="error-example" type="email" value="alex.example" aria-invalid="true" aria-describedby="error-message">
+                    <p id="error-message"><strong>Error:</strong> Enter an address in the format name@example.com</p>
+                </div>
+                <div class="error-summary">
+                    <h3>There is a problem with your submission</h3>
+                    <p><a href="#deposit">Deposit Check needs attention</a></p>
+                </div>
+                <div class="field-error">
+                    <label>Deposit Check</label>
+                    <p id="error-message2"><strong>Error:</strong> Must agree to $50 nonrefundable deposit</p>
+                </div>
+                <button type="button" disabled>Start a new Application</button>
+            </section>
+        </main>
+</body>
