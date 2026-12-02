@@ -78,6 +78,10 @@ h2 {
     font-family: var(--font-family-head);
     margin: 0 var(--space-small);
 }
+h3 {
+    margin-top: var(--space-big);
+    font-family: var(--font-family-head);
+}
 p {
     margin: var(--space-small) 0;
 }
