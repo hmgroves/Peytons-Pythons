@@ -42,11 +42,23 @@
                 <div class="field">
                     <label for="name">Full Name</label>
                     <input id="name" name="name" type="text" autocomplete="name" required>
+                    <div class="field-error">
+                    <label>Full Name</label>
+                    <p id="error-message2"><strong>Error:</strong> Must enter a full, legal name</p>
                 </div>
+                </div>
+
                 <div class="field">
                     <label for="email">Email address</label>
                     <input id="email" name="email" type="email" autocomplete="email" required>
+                    <div class="field-error2">
+                    <label for="error-example">Email address</label>
+                    <p id="error-message"><strong>Error:</strong> Enter an address in the format name@example.com</p>
                 </div>
+                </div>
+                
+                
+
                 <div class="field">
                     <label for="phone">Phone Number (optional)</label>
                     <input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="12">
@@ -75,28 +87,5 @@
                 </fieldset>
                 <button type="submit">Submit Application</button>
             </form>
-            <section id="states">
-                <h2>F5 · State and Recovery Specimen</h2>
-                <p>Document default, focus, required, valid, invalid, disabled, and a static server-returned error. Keep this section separate from the 
-                    primary blank form when necessary to avoid misleading users.</p>
-                <div class="error-summary">
-                    <h3>There is a problem with your submission</h3>
-                    <p><a href="#error-example">Email address needs attention</a></p>
-                </div>
-                <div class="field-error">
-                    <label for="error-example">Email address</label>
-                    <input id="error-example" type="email" value="alex.example" aria-invalid="true" aria-describedby="error-message">
-                    <p id="error-message"><strong>Error:</strong> Enter an address in the format name@example.com</p>
-                </div>
-                <div class="error-summary">
-                    <h3>There is a problem with your submission</h3>
-                    <p><a href="#deposit">Deposit Check needs attention</a></p>
-                </div>
-                <div class="field-error">
-                    <label>Deposit Check</label>
-                    <p id="error-message2"><strong>Error:</strong> Must agree to $50 nonrefundable deposit</p>
-                </div>
-                <button type="button" disabled>Start a new Application</button>
-            </section>
         </main>
 </body>
