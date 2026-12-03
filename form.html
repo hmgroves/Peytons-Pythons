@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Coiny&family=Dongle&family=Sniglet:wght@400;800&family=Tangerine:wght@400;700&display=swap" 
     rel="stylesheet">
-  <title>Peyton's Pythons - Application Form</title>
+  <title>Peyton's Pythons - Application</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="form.css">
   <script src="navigation.js" defer></script>
@@ -16,7 +16,7 @@
     <header>
         <span class="first">
         <p class="eyebrow">Application Request</p>
-        <h1>Adopt a Baby Ball Python</h1>
+        <a href="index.html"><h1>Adopt a Baby Ball Python</h1></a>
         <p class="lede">Fill out this form to be considered to adopt from the next clutch. <br>
             After submission you will receive an email within 48 hours letting you know of your application status.</p>
         </span>
@@ -24,7 +24,7 @@
             <button class="menu-button" type="button" aria-controls="primary-nav" aria-expanded="false" hidden>Menu</button>
             <ul class="nav-list" id="primary-nav">
                 <li><a href="index.html">Home</a></li>
-                <li><a href="form.html" aria-current="page">Baby Form</a></li>
+                <li><a href="form.html" aria-current="page">Adoption Application</a></li>
                 <li><a href="blog.html">Blog Posts</a></li>
                 <li><a href="index.html#section-four">Newsletter</a></li>
             </ul>
@@ -47,7 +47,6 @@
                     <p id="error-message2"><strong>Error:</strong> Must enter a full, legal name</p>
                 </div>
                 </div>
-
                 <div class="field">
                     <label for="email">Email address</label>
                     <input id="email" name="email" type="email" autocomplete="email" required>
@@ -56,9 +55,6 @@
                     <p id="error-message"><strong>Error:</strong> Enter an address in the format name@example.com</p>
                 </div>
                 </div>
-                
-                
-
                 <div class="field">
                     <label for="phone">Phone Number (optional)</label>
                     <input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="12">
@@ -85,7 +81,13 @@
                     <label class="choice"><input type="checkbox" name="deposit" required> Yes</label>
                 </div>
                 </fieldset>
-                <button type="submit">Submit Application</button>
+                <button class="action" type="submit">Submit Application</button>
             </form>
         </main>
+    <footer>
+        <button class="action1" type="button" onclick="alert('Eep! You clicked me!')"><img src="assets/crayon-pied.png" alt="A small crayon style drawing of a pied 
+            ball python" width="100" height="100"></button>
+        <p>&copy; 2026 Peyton's Pythons. All rights reserved.</p>
+    </footer>
 </body>
+</html>

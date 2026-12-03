@@ -91,8 +91,15 @@ a {
 a:hover {
     text-decoration: none;
 }
+a h1 {
+    color: var(--color-text);
+    text-decoration: none;
+}
 ul {
     margin: var(--space-med) 0;
+}
+img {
+    border-radius: var(--radius-med);
 }
 
 .menu-button { 
@@ -143,7 +150,7 @@ ul {
 .eyebrow {
     color: var(--color-accent);
 }
-.card { 
+.card, .blog-card { 
     display: grid;
     padding: var(--space-med); 
     margin: 0 0 var(--space-big) 0;
@@ -156,7 +163,7 @@ ul {
     display: block;
     margin: var(--space-big) auto;
     border: 5px solid var(--color-accent);
-    border-radius: var(--radius-small);
+    border-radius: var(--radius-med);
     max-width: 80%;
     height: auto;
 }
@@ -195,7 +202,31 @@ ul {
     display:block;
     padding:.4rem;
 }
+.theme-alt { 
+  --color-accent: #fffdf2;
+  --color-card: #e2ba80;
+  --color-main: #714019;
+  --space-big: 1rem;
+  --space-med: .5rem;
+  --space-small: .25rem;
+  --radius-big: 6rem;
+  --radius-small: 4rem;
+  --width-large: 40rem;
+  --content-justify: center;
+ }
 
+.action1:hover, .action1:focus-visible { 
+    transform:translateY(-.125rem); 
+}
+.action1:active { 
+    transform:translateY(.125rem); 
+}
+
+@media (prefers-reduced-motion:no-preference) {
+  .action1 { 
+    transition:transform 160ms ease-out; 
+}
+}
 @media (min-width:52rem){
     main{
         grid-template-columns:15rem 1fr;
@@ -230,19 +261,18 @@ ul {
         grid-column: var(--grid-columns);
     }
     .news-button {
-    margin-top: 0;
-}
-}
-
-.theme-alt { 
-  --color-accent: #fffdf2;
-  --color-card: #e2ba80;
-  --color-main: #714019;
-  --space-big: 1rem;
-  --space-med: .5rem;
-  --space-small: .25rem;
-  --radius-big: 12rem;
-  --radius-small: 4rem;
-  --width-large: 40rem;
-  --content-justify: center;
+        margin-top: 0;
+    }
+    .theme-alt { 
+        --color-accent: #fffdf2;
+        --color-card: #e2ba80;
+        --color-main: #714019;
+        --space-big: 1rem;
+        --space-med: .5rem;
+        --space-small: .25rem;
+        --radius-big: 12rem;
+        --radius-small: 4rem;
+        --width-large: 40rem;
+        --content-justify: center;
  }
+}
