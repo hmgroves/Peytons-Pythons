@@ -229,9 +229,9 @@ img {
 }
 
 @media (prefers-reduced-motion:no-preference) {
-  .action1 { 
-    transition:transform 160ms ease-out; 
-}
+    .action1 { 
+        transition:transform 160ms ease-out; 
+    }
 }
 @media (min-width:52rem){
     main{
